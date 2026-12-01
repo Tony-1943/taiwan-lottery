@@ -1,5 +1,25 @@
 [
     {
+        "id": "3ce02f5d017a4910a575650191b90550",
+        "name": "錢包滿滿",
+        "price": 100,
+        "firstPrize": 300000,
+        "odds": "31.00",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20261125_150914754_1.jpg",
+        "listingDate": "2026-12-01",
+        "downDate": "2027-06-01"
+    },
+    {
+        "id": "2c5774af744b4564ab4fb9c820dc8845",
+        "name": "財氣旺旺旺",
+        "price": 200,
+        "firstPrize": 2000000,
+        "odds": "32.00",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20261125_150338253_1.jpg",
+        "listingDate": "2026-12-01",
+        "downDate": "2027-06-01"
+    },
+    {
         "id": "04829469e2554e71b2f9e3951d221925",
         "name": "金鑽派對",
         "price": 200,
