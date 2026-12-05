@@ -1,5 +1,115 @@
 [
     {
+        "id": "3ce02f5d017a4910a575650191b90550",
+        "name": "錢包滿滿",
+        "price": 100,
+        "firstPrize": 300000,
+        "odds": "31.00",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20261125_150914754_1.jpg",
+        "listingDate": "2026-12-01",
+        "downDate": "2027-06-01"
+    },
+    {
+        "id": "2c5774af744b4564ab4fb9c820dc8845",
+        "name": "財氣旺旺旺",
+        "price": 200,
+        "firstPrize": 2000000,
+        "odds": "32.00",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20261125_150338253_1.jpg",
+        "listingDate": "2026-12-01",
+        "downDate": "2027-06-01"
+    },
+    {
+        "id": "04829469e2554e71b2f9e3951d221925",
+        "name": "金鑽派對",
+        "price": 200,
+        "firstPrize": 2000000,
+        "odds": "33.00",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20261111_101749761_1.jpg",
+        "listingDate": "2026-11-17",
+        "downDate": "2027-05-17"
+    },
+    {
+        "id": "26ffeb28fd73460d81b982642cf78672",
+        "name": "猜拳高手",
+        "price": 200,
+        "firstPrize": 2000000,
+        "odds": "31.00",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20261028_154430902_1.jpg",
+        "listingDate": "2026-11-03",
+        "downDate": "2027-05-03"
+    },
+    {
+        "id": "61dab1ef7ea14de0a6eba5aec0e7bb32",
+        "name": "獎金射手",
+        "price": 200,
+        "firstPrize": 2000000,
+        "odds": "34.00",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20261028_154238590_1.jpg",
+        "listingDate": "2026-11-03",
+        "downDate": "2027-05-03"
+    },
+    {
+        "id": "9eace25a8f3d40b082f87700be223722",
+        "name": "金骰子",
+        "price": 100,
+        "firstPrize": 500000,
+        "odds": "34.02",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20261013_164538284_1.jpg",
+        "listingDate": "2026-10-20",
+        "downDate": "2027-04-20"
+    },
+    {
+        "id": "fbedb971c22e4383b547aba803d8e91b",
+        "name": "好運強強滾",
+        "price": 200,
+        "firstPrize": 2000000,
+        "odds": "35.00",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20261013_164327300_1.jpg",
+        "listingDate": "2026-10-20",
+        "downDate": "2027-04-20"
+    },
+    {
+        "id": "e8b6f587406c4ed9a35bb90f70d8de8f",
+        "name": "喜從天降",
+        "price": 200,
+        "firstPrize": 2000000,
+        "odds": "30.40",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260924_155920615_1.jpg",
+        "listingDate": "2026-10-05",
+        "downDate": "2027-04-07"
+    },
+    {
+        "id": "9a804d7aaa4348db872aa84755487ff4",
+        "name": "10來添金",
+        "price": 500,
+        "firstPrize": 5000000,
+        "odds": "41.00",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260924_155651751_1.jpg",
+        "listingDate": "2026-10-05",
+        "downDate": "2027-04-07"
+    },
+    {
+        "id": "8e3bcdc59b2b420db230b76890a81bfe",
+        "name": "金磚疊疊樂",
+        "price": 200,
+        "firstPrize": 2000000,
+        "odds": "35.00",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260909_143422240_1.jpg",
+        "listingDate": "2026-09-15",
+        "downDate": "2027-03-15"
+    },
+    {
+        "id": "a8bf234dd0654b8d8ddd69cd8fe18b71",
+        "name": "獎金大作戰",
+        "price": 200,
+        "firstPrize": 2000000,
+        "odds": "33.00",
+        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260909_143218755_1.jpg",
+        "listingDate": "2026-09-15",
+        "downDate": "2027-03-15"
+    },
+    {
         "id": "5551ee394c3342cba556f25a4577f13c",
         "name": "好運樂加倍",
         "price": 200,
@@ -118,125 +228,5 @@
         "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260609_105608478_1.jpg",
         "listingDate": "2026-06-15",
         "downDate": "2026-12-15"
-    },
-    {
-        "id": "dd7e1309f5434275a6ed9e0f6c4a3792",
-        "name": "好運發發",
-        "price": 200,
-        "firstPrize": 88000,
-        "odds": "31.99",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260527_161218989_1.jpg",
-        "listingDate": "2026-06-02",
-        "downDate": "2026-12-02"
-    },
-    {
-        "id": "a491e2d76a5c479ab2b0aa6661cb6b8c",
-        "name": "樂刮$5,000",
-        "price": 500,
-        "firstPrize": 3000000,
-        "odds": "34.73",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260527_160952539_1.jpg",
-        "listingDate": "2026-06-02",
-        "downDate": "2026-12-02"
-    },
-    {
-        "id": "eef04c61e8a4446c9ebddf43a205db92",
-        "name": "點球成金",
-        "price": 200,
-        "firstPrize": 2000000,
-        "odds": "32.00",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260513_095553754_1.jpg",
-        "listingDate": "2026-05-19",
-        "downDate": "2026-11-19"
-    },
-    {
-        "id": "8c5865c764424927bdfe068a0eb55f60",
-        "name": "獎金倍倍樂",
-        "price": 200,
-        "firstPrize": 2000000,
-        "odds": "31.00",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260513_095311624_1.jpg",
-        "listingDate": "2026-05-19",
-        "downDate": "2026-11-19"
-    },
-    {
-        "id": "692c7e517d60422c8c104d2e83cfcff2",
-        "name": "金鑽999",
-        "price": 200,
-        "firstPrize": 2000000,
-        "odds": "27.55",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260428_094141520_1.jpg",
-        "listingDate": "2026-05-05",
-        "downDate": "2026-11-05"
-    },
-    {
-        "id": "06172030aee3447baaf40691f61bc1f9",
-        "name": "麻將大賓果",
-        "price": 300,
-        "firstPrize": 3000000,
-        "odds": "36.00",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260428_093601785_1.jpg",
-        "listingDate": "2026-05-05",
-        "downDate": "2026-11-05"
-    },
-    {
-        "id": "3a86b2ae52454e7db19c9e01b790b307",
-        "name": "一觸即發",
-        "price": 200,
-        "firstPrize": 2000000,
-        "odds": "34.00",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260330_143828610_1.jpg",
-        "listingDate": "2026-04-07",
-        "downDate": "2026-10-21"
-    },
-    {
-        "id": "04a455541d7748199c1f4d8971526a87",
-        "name": "獎金獵人",
-        "price": 200,
-        "firstPrize": 2000000,
-        "odds": "30.10",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260330_143540043_1.jpg",
-        "listingDate": "2026-04-07",
-        "downDate": "2026-10-21"
-    },
-    {
-        "id": "3c8ce3598bde4b0ab69b66a9348e4bca",
-        "name": "幸運777",
-        "price": 100,
-        "firstPrize": 700000,
-        "odds": "30.11",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260330_142342980_1.jpg",
-        "listingDate": "2026-04-07",
-        "downDate": "2026-10-07"
-    },
-    {
-        "id": "1f214aefa67d45d0b0991d1f47ce05b3",
-        "name": "幸運拉霸",
-        "price": 200,
-        "firstPrize": 2000000,
-        "odds": "32.99",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260330_142019063_1.jpg",
-        "listingDate": "2026-04-07",
-        "downDate": "2026-10-07"
-    },
-    {
-        "id": "4dcef3c70ff4402989d9943d07bd8d88",
-        "name": "出棋制勝",
-        "price": 200,
-        "firstPrize": 2000000,
-        "odds": "36.00",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260313_175227942_1.jpg",
-        "listingDate": "2026-03-19",
-        "downDate": "2026-09-24"
-    },
-    {
-        "id": "c392dc9b2cc44d109fce020475dfc1ad",
-        "name": "幸運開獎機",
-        "price": 200,
-        "firstPrize": 2000000,
-        "odds": "30.10",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260313_175024366_1.jpg",
-        "listingDate": "2026-03-19",
-        "downDate": "2026-09-24"
     }
 ]
