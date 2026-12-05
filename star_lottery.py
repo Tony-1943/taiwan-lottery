@@ -1,6 +1,12 @@
 import requests
 from datetime import datetime
 now = datetime.now()
+
+headers = {
+    "User-Agent": "Mozilla/5.0",
+    "Referer": "https://www.taiwanlottery.com.tw/"
+    }
+
 # =========================
 # 3星彩
 # =========================
@@ -15,7 +21,7 @@ def get_3star():
         "pageSize": 200
     }
 
-    response = requests.get(url, params=params)
+    response = requests.get(url,params=params,headers=headers,timeout=30)
     response.raise_for_status()
 
     data = response.json()
@@ -48,7 +54,7 @@ def get_4star():
         "pageSize": 200
     }
 
-    response = requests.get(url, params=params)
+    response = requests.get(url,params=params,headers=headers,timeout=30)
     response.raise_for_status()
 
     data = response.json()
