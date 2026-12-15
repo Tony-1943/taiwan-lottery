@@ -208,25 +208,5 @@
         "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260626_104859417_1.jpg",
         "listingDate": "2026-07-02",
         "downDate": "2027-01-04"
-    },
-    {
-        "id": "aefd15760e4f4b67a3446f292b6b21e4",
-        "name": "嗨刮123",
-        "price": 100,
-        "firstPrize": 300000,
-        "odds": "33.01",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260609_110605548_1.jpg",
-        "listingDate": "2026-06-15",
-        "downDate": "2026-12-15"
-    },
-    {
-        "id": "18c1999a95ec452eb74466610202e5bb",
-        "name": "財運高升",
-        "price": 200,
-        "firstPrize": 2000000,
-        "odds": "31.00",
-        "image": "https://cdn.taiwanlottery.com.tw/app/Images/Scratch/20260609_105608478_1.jpg",
-        "listingDate": "2026-06-15",
-        "downDate": "2026-12-15"
     }
 ]
